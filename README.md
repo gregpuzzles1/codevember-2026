@@ -17,6 +17,7 @@ Codevember is a creative coding challenge where you build small projects during 
 - Day 26: [Spore Alignment](https://gregpuzzles1.github.io/codevember-2026/26/)
 - Day 27: [Beneath the Prairie](https://gregpuzzles1.github.io/codevember-2026/27/)
 - Day 29: [Portal Pulse](https://gregpuzzles1.github.io/codevember-2026/29/)
+- Day 30: [Dissolve](https://gregpuzzles1.github.io/codevember-2026/30/)
 <!-- days:end -->
 
 ## Updating the calendar
