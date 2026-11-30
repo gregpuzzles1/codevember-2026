@@ -21,5 +21,14 @@ body { display: flex; flex-direction: column; align-items: center; justify-conte
   opacity: 0; pointer-events: none; transition: opacity 1.6s ease;
 }
 #message.show { opacity: 1; }
+#replay {
+  position: absolute; z-index: 1; bottom: 10%; padding: .75rem 1.4rem;
+  border: 1px solid #aab8; border-radius: 999px; background: #171720; color: #fff;
+  font: inherit; font-weight: 700; letter-spacing: .04em; cursor: pointer;
+  opacity: 0; pointer-events: none; transform: translateY(.5rem);
+  transition: opacity .4s ease, transform .4s ease;
+}
+body.done #replay { opacity: 1; pointer-events: auto; transform: translateY(0); }
+#replay:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
 #hint { margin: 0; font-size: .9rem; opacity: .6; transition: opacity .6s; }
 body.done #hint, body.busy #hint { opacity: 0; }

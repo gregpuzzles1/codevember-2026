@@ -113,12 +113,20 @@ function dissolveAll() {
   }, TOTAL + 700);
 }
 
-document.body.addEventListener('click', () => {
-  if (state === 'idle') dissolveAll();
-  else if (state === 'done') {
-    document.body.classList.remove('done');
-    fadeIn();
-  }
+function replay() {
+  if (state !== 'done') return;
+  document.body.classList.remove('done');
+  fadeIn();
+}
+
+document.getElementById('replay').addEventListener('click', (event) => {
+  event.stopPropagation();
+  replay();
 });
 
-Promise.all(imgs.map((i) => i.decode().catch(() => {}))).then(fadeIn);
+document.body.addEventListener('click', () => {
+  if (state === 'idle') dissolveAll();
+  else if (state === 'done') replay();
+});
+
+Promise.all(imgs.map((i) => i.decode().catch(() => {}))).then(() => fadeIn());
