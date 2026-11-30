@@ -3,7 +3,7 @@ body { display: flex; flex-direction: column; align-items: center; justify-conte
 
 #wall {
   display: grid; gap: 6px; grid-template-columns: repeat(3, 1fr);
-  width: min(96vw, 84vh * 1.143);
+  width: min(96vw, calc((84vh - 30px) * 0.95238 + 12px));
 }
 .cell { aspect-ratio: 1200 / 630; }
 .cell img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 4px; user-select: none; -webkit-user-drag: none; opacity: 0; transition: opacity .8s ease; }
@@ -11,7 +11,7 @@ body { display: flex; flex-direction: column; align-items: center; justify-conte
 .cell img.gone { opacity: 0; transition: none; }
 
 @media (min-width: 900px) and (orientation: landscape) {
-  #wall { grid-template-columns: repeat(5, 1fr); width: min(96vw, 84vh * 3.17); }
+  #wall { grid-template-columns: repeat(4, 1fr); width: min(96vw, calc((84vh - 18px) * 1.90476 + 18px)); }
 }
 
 #message {

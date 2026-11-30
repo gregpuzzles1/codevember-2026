@@ -1,6 +1,6 @@
 const files = [
   '12.png', '13.jpg', '15.png', '16.png', '17.png', '18.png', '19.png', '20.png',
-  '22.png', '23.png', '24.png', '25.png', '26.png', '27.png', '29.png',
+  '22.png', '23.png', '24.png', '25.png', '26.png', '27.png', '29.png', 'social-preview.png',
 ];
 
 const wall = document.getElementById('wall');
@@ -16,8 +16,8 @@ const imgs = files.map((f, i) => {
   const cell = document.createElement('div');
   cell.className = 'cell';
   const img = new Image();
-  img.src = `images/${f}`;
-  img.alt = `Day ${parseInt(f, 10)} social preview`;
+  img.src = f === 'social-preview.png' ? f : `images/${f}`;
+  img.alt = `Day ${f === 'social-preview.png' ? 30 : parseInt(f, 10)} social preview`;
   img.draggable = false;
   cell.appendChild(img);
   wall.appendChild(cell);
