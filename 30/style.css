@@ -10,7 +10,11 @@ body { display: flex; flex-direction: column; align-items: center; justify-conte
 .cell img.in { opacity: 1; }
 .cell img.gone { opacity: 0; transition: none; }
 
-@media (min-width: 900px) and (orientation: landscape) {
+@media (max-width: 899px) and (orientation: portrait) {
+  .cell:last-child { grid-column: 2; }
+}
+
+@media (orientation: landscape) {
   #wall { grid-template-columns: repeat(4, 1fr); width: min(96vw, calc((84vh - 18px) * 1.90476 + 18px)); }
 }
 
