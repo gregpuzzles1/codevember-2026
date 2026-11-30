@@ -33,7 +33,7 @@ test('detects complete projects and generates both files idempotently', (t) => {
   const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   const readme = fs.readFileSync(path.join(root, 'README.md'), 'utf8');
   assert.equal((html.match(/class="day-card/g) || []).length, 30);
-  assert.match(html, /href="\.\/24\/"/);
+  assert.match(html, /<a href="\.\/24\/" target="_blank" rel="noopener"/);
   assert.match(html, /src="\.\/24\/public\/social-preview\.jpg"/);
   assert.doesNotMatch(html, /href="\.\/2[56]\/"/);
   assert.ok(readme.includes('Day 24: [A \\[Little\\] Nest](https://gregpuzzles1.github.io/codevember-2026/24/)'));

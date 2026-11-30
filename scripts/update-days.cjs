@@ -76,7 +76,7 @@ function updateDays(root) {
     const info = `<div class="day-info"><div><span class="day-number">Day ${number}</span><h2 class="day-word">${word}</h2></div><span class="status">${preview ? 'Explore ↗' : 'Prompt'}</span></div>`;
     return preview
       ? `      <li class="day-card complete">
-        <a href="./${day}/" aria-label="Day ${day}: ${word} — open project">
+        <a href="./${day}/" target="_blank" rel="noopener" aria-label="Day ${day}: ${word} — open project">
           <img class="preview" src="./${preview}" alt="" loading="lazy" decoding="async">
           ${info}
         </a>
